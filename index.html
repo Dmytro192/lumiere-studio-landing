@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pl" style="scroll-behavior:smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>LUMIÈRE STUDIO — salon urody na Mokotowskiej w Warszawie</title>
+<meta name="description" content="Salon urody w centrum Warszawy: manicure hybrydowy, stylizacja brwi i rzęs, pielęgnacja włosów. Sterylizacja w autoklawie klasy B, spokojna atmosfera, rezerwacja online i przez Booksy.">
+<meta name="theme-color" content="#FAF7F4">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="LUMIÈRE STUDIO">
+<meta property="og:title" content="LUMIÈRE STUDIO — salon urody w Warszawie">
+<meta property="og:description" content="Manicure, brwi i rzęsy, pielęgnacja włosów. Naturalny efekt i obsługa bez pośpiechu. Umów wizytę online lub przez Booksy.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1200&q=70">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BeautySalon","name":"LUMIÈRE STUDIO","telephone":"+48500000000","priceRange":"zł zł","address":{"@type":"PostalAddress","streetAddress":"ul. Mokotowska 24","postalCode":"00-561","addressLocality":"Warszawa","addressCountry":"PL"},"openingHours":["Mo-Sa 09:00-21:00","Su 10:00-17:00"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"180"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap&subset=latin-ext" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{cream:'#FAF7F4',ink:'#1F1D1B',sand:'#F1EAE3',bronze:'#B87D5E'},fontFamily:{serif:['"Cormorant Garamond"','Georgia','serif'],sans:['Manrope','Inter','system-ui','sans-serif']}}}}
+</script>
+<style>
+:root{box-sizing:border-box}
+html{scroll-padding-top:84px}
+body{background:#FAF7F4;color:#1F1D1B}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+.ph{background:linear-gradient(135deg,#E8D9CC,#D9BFA9 55%,#C9A48A);position:relative;overflow:hidden}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.hv:hover .ph img,.hv:hover.ph img{transform:scale(1.07)}
+input[type=text],input[type=tel],input[type=date],select{background:#fff;border:1px solid #E3D7CB;border-radius:12px;padding:12px 14px;width:100%;font-size:16px;outline:none}
+input:focus,select:focus{border-color:#B87D5E;box-shadow:0 0 0 3px #B87D5E22}
+input[type=checkbox]{accent-color:#B87D5E;width:18px;height:18px;margin-top:2px;flex-shrink:0}
+.tab.on{background:#1F1D1B;color:#FAF7F4}
+button:focus-visible,a:focus-visible{outline:2px solid #B87D5E;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.reveal{transition:none;opacity:1;transform:none}html{scroll-behavior:auto!important}}
+</style>
+</head>
+<body class="font-sans antialiased">
+
+<header class="fixed top-0 inset-x-0 z-40 bg-cream/90 backdrop-blur border-b border-sand" style="padding-top:env(safe-area-inset-top,0px)">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#top" class="font-serif text-xl sm:text-2xl tracking-[.18em] font-semibold">LUMIÈRE <span class="text-bronze">STUDIO</span></a>
+    <nav class="hidden md:flex gap-8 text-sm" aria-label="Menu główne">
+      <a href="#services" class="hover:text-bronze">Usługi</a><a href="#masters" class="hover:text-bronze">Zespół</a><a href="#works" class="hover:text-bronze">Realizacje</a><a href="#reviews" class="hover:text-bronze">Opinie</a><a href="#contacts" class="hover:text-bronze">Kontakt</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <button data-book class="hidden sm:inline-block bg-bronze text-white text-sm px-5 py-2.5 rounded-full hover:bg-ink transition">Umów wizytę</button>
+      <button id="burger" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mmenu" class="md:hidden w-11 h-11 grid place-items-center" data-i="menu"></button>
+    </div>
+  </div>
+  <div id="mmenu" class="hidden md:hidden bg-cream border-t border-sand px-5 py-4 space-y-1">
+    <a href="#services" class="block py-3 text-lg">Usługi</a><a href="#masters" class="block py-3 text-lg">Zespół</a><a href="#works" class="block py-3 text-lg">Realizacje</a><a href="#reviews" class="block py-3 text-lg">Opinie</a><a href="#contacts" class="block py-3 text-lg">Kontakt</a>
+    <button data-book class="w-full mt-2 bg-bronze text-white py-3.5 rounded-full">Umów wizytę</button>
+  </div>
+</header>
+
+<main id="top">
+<!-- Hero -->
+<section class="pt-28 pb-16 md:pt-36 md:pb-24">
+  <div class="max-w-6xl mx-auto px-5 grid md:grid-cols-2 gap-10 md:gap-14 items-center">
+    <div class="reveal">
+      <p class="text-bronze text-xs tracking-[.3em] uppercase mb-5">Salon urody · Warszawa</p>
+      <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl leading-[1.02] font-medium">Uroda, w&nbsp;której czujesz się <em class="text-bronze">sobą</em></h1>
+      <p class="mt-6 text-base sm:text-lg text-ink/70 max-w-md leading-relaxed">Delikatna pielęgnacja, naturalny efekt i obsługa bez pośpiechu. Podkreślamy Twoją indywidualność, zamiast ją zmieniać.</p>
+      <div class="mt-8 flex flex-col sm:flex-row gap-3">
+        <button data-book class="bg-bronze text-white px-8 py-4 rounded-full hover:bg-ink transition">Umów wizytę online</button>
+        <a href="#services" class="border border-ink/25 px-8 py-4 rounded-full text-center hover:border-bronze hover:text-bronze transition">Zobacz cennik</a>
+      </div>
+    </div>
+    <div class="relative reveal">
+      <div class="ph rounded-t-[200px] rounded-b-3xl aspect-[4/5] shadow-xl"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=900&q=70" alt="Jasne, eleganckie wnętrze salonu urody LUMIÈRE STUDIO" onerror="this.remove()"></div>
+      <div class="absolute -bottom-5 left-4 sm:-left-6 bg-white rounded-2xl shadow-lg px-5 py-4 flex items-center gap-3">
+        <div class="font-serif text-4xl text-bronze leading-none">4,9</div>
+        <div><div class="text-bronze flex" data-stars="5" aria-label="Ocena 4,9 na 5"></div><div class="text-xs text-ink/60 mt-1">ponad 180 opinii</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Advantages -->
+<section class="py-12"><div id="adv" class="max-w-6xl mx-auto px-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div></section>
+
+<!-- Services -->
+<section id="services" class="py-16 md:py-24">
+  <div class="max-w-4xl mx-auto px-5">
+    <div class="text-center reveal">
+      <p class="text-bronze text-xs tracking-[.3em] uppercase mb-3">Usługi i ceny</p>
+      <h2 class="font-serif text-4xl md:text-5xl">Cennik salonu</h2>
+    </div>
+    <div id="tabs" role="tablist" class="mt-8 flex gap-2 overflow-x-auto pb-2 sm:justify-center -mx-5 px-5"></div>
+    <div id="slist" role="tabpanel" class="mt-6 bg-sand rounded-3xl p-3 sm:p-5"></div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="works" class="py-16 md:py-24">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center reveal">
+      <p class="text-bronze text-xs tracking-[.3em] uppercase mb-3">Realizacje i wnętrza</p>
+      <h2 class="font-serif text-4xl md:text-5xl">Atmosfera i efekty</h2>
+    </div>
+    <div id="gal" class="mt-10 grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-4"></div>
+  </div>
+</section>
+
+<!-- Masters -->
+<section id="masters" class="py-16 md:py-24 bg-sand/60">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center reveal">
+      <p class="text-bronze text-xs tracking-[.3em] uppercase mb-3">Zespół</p>
+      <h2 class="font-serif text-4xl md:text-5xl">Nasze specjalistki</h2>
+    </div>
+    <div id="mst" class="mt-10 grid sm:grid-cols-3 gap-6"></div>
+  </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews" class="py-16 md:py-24">
+  <div class="max-w-6xl mx-auto px-5">
+    <div class="text-center reveal">
+      <p class="text-bronze text-xs tracking-[.3em] uppercase mb-3">Opinie</p>
+      <h2 class="font-serif text-4xl md:text-5xl">Mówią nasze klientki</h2>
+    </div>
+    <div id="rev" class="mt-10 grid md:grid-cols-3 gap-5"></div>
+  </div>
+</section>
+
+<!-- Contacts -->
+<section id="contacts" class="py-16 md:py-24 bg-sand/60">
+  <div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-8">
+    <div class="bg-white rounded-3xl p-6 sm:p-9 reveal">
+      <h2 class="font-serif text-3xl sm:text-4xl">Szybkie zgłoszenie</h2>
+      <p class="text-ink/60 mt-2 text-sm">Oddzwonimy w ciągu 15 minut i dobierzemy dogodny termin.</p>
+      <form id="f1" class="mt-6 space-y-3" data-form novalidate>
+        <input type="text" name="name" required placeholder="Imię" autocomplete="given-name" aria-label="Imię">
+        <input type="tel" name="contact" required placeholder="Telefon lub WhatsApp" autocomplete="tel" aria-label="Telefon lub WhatsApp">
+        <select name="service" required data-services aria-label="Usługa"></select>
+        <input type="date" name="date" required aria-label="Preferowana data">
+        <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" style="display:none">
+        <label class="flex gap-3 text-xs text-ink/60 leading-relaxed"><input type="checkbox" name="consent" required><span>Wyrażam zgodę na kontakt w sprawie rezerwacji i przetwarzanie danych w tym celu (RODO).</span></label>
+        <button class="w-full bg-bronze text-white py-4 rounded-full hover:bg-ink transition">Wyślij zgłoszenie</button>
+      </form>
+    </div>
+    <div class="space-y-5 reveal">
+      <div class="bg-white rounded-3xl p-6 sm:p-9">
+        <div class="space-y-4 text-sm sm:text-base">
+          <div class="flex gap-3"><span class="text-bronze shrink-0" data-i="pin"></span><span>ul. Mokotowska 24, 00-561 Warszawa<br><span class="text-ink/50 text-sm">Śródmieście, 5 minut od metra Politechnika</span></span></div>
+          <div class="flex gap-3"><span class="text-bronze shrink-0" data-i="clock"></span><span>Pn–Sb 9:00–21:00<br>Nd 10:00–17:00</span></div>
+        </div>
+        <a href="https://booksy.com/pl-pl/" target="_blank" rel="noopener" class="mt-6 flex items-center justify-center gap-2 bg-bronze text-white rounded-full py-3.5 hover:bg-ink transition"><span data-i="cal"></span>Rezerwuj przez Booksy</a>
+        <div class="grid grid-cols-3 gap-2 mt-3 text-sm">
+          <a href="https://wa.me/48500000000" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 border border-ink/15 rounded-full py-3 hover:border-bronze hover:text-bronze transition"><span data-i="chat" data-s="18"></span>WhatsApp</a>
+          <a href="https://instagram.com/lumierestudio" target="_blank" rel="noopener" class="flex items-center justify-center gap-2 border border-ink/15 rounded-full py-3 hover:border-bronze hover:text-bronze transition"><span data-i="insta" data-s="18"></span>Instagram</a>
+          <a href="tel:+48500000000" class="flex items-center justify-center gap-2 bg-ink text-cream rounded-full py-3 hover:bg-bronze transition"><span data-i="phone" data-s="18"></span>Zadzwoń</a>
+        </div>
+      </div>
+      <div class="rounded-3xl overflow-hidden border border-white h-64 bg-sand">
+        <iframe title="Mapa: LUMIÈRE STUDIO, ul. Mokotowska 24, Warszawa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full h-full border-0" src="https://www.openstreetmap.org/export/embed.html?bbox=21.0120%2C52.2195%2C21.0270%2C52.2260&amp;layer=mapnik&amp;marker=52.2227%2C21.0194"></iframe>
+      </div>
+      <a href="https://www.openstreetmap.org/?mlat=52.2227&amp;mlon=21.0194#map=17/52.2227/21.0194" target="_blank" rel="noopener" class="block text-xs text-ink/50 text-center -mt-2">Otwórz większą mapę</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="bg-ink text-cream/80 pt-14" style="padding-bottom:calc(2.5rem + env(safe-area-inset-bottom,0px))">
+  <div class="max-w-6xl mx-auto px-5 grid sm:grid-cols-3 gap-8 text-sm">
+    <div><div class="font-serif text-2xl tracking-[.18em] text-cream">LUMIÈRE STUDIO</div><p class="mt-3 text-cream/60 max-w-xs">Salon urody i pielęgnacji w sercu Warszawy. Troska, naturalność i dbałość o detale.</p></div>
+    <div class="grid grid-cols-2 gap-2 content-start"><a href="#services" class="hover:text-white">Usługi</a><a href="#masters" class="hover:text-white">Zespół</a><a href="#works" class="hover:text-white">Realizacje</a><a href="#reviews" class="hover:text-white">Opinie</a><a href="#contacts" class="hover:text-white">Kontakt</a></div>
+    <div><div class="text-cream mb-2">Godziny otwarcia</div><p>Pn–Sb: 9:00–21:00</p><p>Nd: 10:00–17:00</p><p class="mt-2">+48 500 000 000</p></div>
+  </div>
+  <div class="max-w-6xl mx-auto px-5 mt-10 pt-6 border-t border-white/10 text-xs text-cream/50">© 2026 LUMIÈRE STUDIO. Wszelkie prawa zastrzeżone. Projekt demonstracyjny (portfolio).</div>
+</footer>
+
+<!-- Floating contact -->
+<div id="fab" class="fixed right-4 z-40 flex flex-col items-end gap-2" style="bottom:calc(1rem + env(safe-area-inset-bottom,0px))">
+  <div id="fabmenu" class="hidden flex-col items-end gap-2 text-sm">
+    <a href="https://booksy.com/pl-pl/" target="_blank" rel="noopener" class="bg-bronze text-white rounded-full px-5 py-3 shadow-lg">Rezerwuj przez Booksy</a>
+    <a href="https://wa.me/48500000000" target="_blank" rel="noopener" class="bg-white text-ink rounded-full px-5 py-3 shadow-lg border border-sand">Napisz na WhatsApp</a>
+  </div>
+  <button id="fabbtn" aria-label="Szybki kontakt" aria-expanded="false" class="w-14 h-14 rounded-full bg-ink text-cream grid place-items-center shadow-xl hover:bg-bronze transition" data-i="chat" data-s="26"></button>
+</div>
+
+<!-- Modal -->
+<div id="modal" class="hidden fixed inset-0 z-50 bg-ink/60 backdrop-blur-sm items-end sm:items-center justify-center p-0 sm:p-5" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="bg-cream w-full sm:max-w-md rounded-t-3xl sm:rounded-3xl p-6 sm:p-8 max-h-[92vh] overflow-y-auto relative">
+    <button id="mclose" aria-label="Zamknij" class="absolute top-4 right-4 w-10 h-10 grid place-items-center" data-i="x"></button>
+    <h3 id="mt" class="font-serif text-3xl">Rezerwacja online</h3>
+    <p class="text-sm text-ink/60 mt-1">Wybierz usługę i specjalistkę — potwierdzimy termin.</p>
+    <a href="https://booksy.com/pl-pl/" target="_blank" rel="noopener" class="mt-4 flex items-center justify-between gap-3 bg-sand rounded-2xl px-4 py-3 text-sm hover:bg-bronze hover:text-white transition"><span>Wolisz Booksy? Zarezerwuj termin od razu</span><span aria-hidden="true">→</span></a>
+    <form id="f2" class="mt-4 space-y-3" data-form novalidate>
+      <select name="service" required data-services aria-label="Usługa"></select>
+      <select name="master" id="msel" aria-label="Specjalistka"></select>
+      <input type="text" name="name" required placeholder="Imię" autocomplete="given-name" aria-label="Imię">
+      <input type="tel" name="contact" required placeholder="Telefon lub WhatsApp" autocomplete="tel" aria-label="Telefon lub WhatsApp">
+      <input type="date" name="date" required aria-label="Preferowana data">
+      <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" style="display:none">
+      <label class="flex gap-3 text-xs text-ink/60 leading-relaxed"><input type="checkbox" name="consent" required><span>Wyrażam zgodę na kontakt w sprawie rezerwacji (RODO).</span></label>
+      <button class="w-full bg-bronze text-white py-4 rounded-full hover:bg-ink transition">Umów wizytę</button>
+    </form>
+  </div>
+</div>
+
+<!-- Toast (top, so it never overlaps the floating button) -->
+<div id="toast" role="status" aria-live="polite" class="fixed left-1/2 -translate-x-1/2 z-[60] bg-ink text-cream rounded-2xl px-5 py-4 shadow-2xl flex items-center gap-3 transition-all duration-500 opacity-0 pointer-events-none -translate-y-6 w-[calc(100%-2rem)] max-w-sm" style="top:calc(4.75rem + env(safe-area-inset-top,0px))">
+  <span id="ticon" class="text-bronze shrink-0" data-i="check"></span><span id="ttext" class="text-sm"></span>
+</div>
+
+<script>
+/* ============ CONFIG ============
+   Formularz używa Web3Forms (https://web3forms.com — darmowy klucz po podaniu e-maila).
+   1) Wygeneruj klucz  2) Wklej go poniżej zamiast YOUR_ACCESS_KEY.
+   Dopóki klucz nie jest ustawiony, działa tryb demo: zgłoszenie zapisuje się w localStorage
+   (klucz "lumiere:lastBooking") i pokazuje się powiadomienie. */
+const ACCESS_KEY = 'YOUR_ACCESS_KEY';
+const BOOKSY_URL = 'https://booksy.com/pl-pl/';
+
+const IC={
+menu:'<path d="M4 7h16M4 12h16M4 17h16"/>',x:'<path d="M6 6l12 12M18 6L6 18"/>',
+shield:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/>',
+gem:'<path d="M6 4h12l3 5-9 11L3 9z"/><path d="M3 9h18M9 4l3 5 3-5"/>',
+pin:'<path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+award:'<circle cx="12" cy="9" r="6"/><path d="M8.5 14L7 22l5-3 5 3-1.5-8"/>',
+clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+phone:'<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/>',
+chat:'<path d="M21 12a8 8 0 01-11.8 7L4 20l1.2-4.6A8 8 0 1121 12z"/>',
+insta:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6"/>',
+cal:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M8 3v4M16 3v4M3 10h18"/>',
+check:'<circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/>',
+alert:'<circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.1"/>',
+star:'<path fill="currentColor" d="M12 3l2.7 5.8 6.3.8-4.6 4.3 1.2 6.3L12 17l-5.6 3.2 1.2-6.3L3 9.6l6.3-.8z"/>'};
+const ic=(n,s=24)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[n]}</svg>`;
+const U=(id,w=800)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&q=70`;
+const ph=(id,alt,cls='',w)=>`<div class="ph ${cls}"><img src="${U(id,w)}" alt="${alt}" loading="lazy" onerror="this.remove()"></div>`;
+const $=s=>document.querySelector(s);
+
+const ADV=[['shield','Sterylizacja w autoklawie klasy B','Narzędzia sterylizujemy w medycznym autoklawie klasy B i pakujemy w jednorazowe saszetki — osobno dla każdej klientki.'],['gem','Produkty premium','Pracujemy na profesjonalnych markach: hipoalergicznie, trwale i delikatnie dla płytki paznokcia oraz skóry.'],['pin','W centrum miasta','Mokotowska 24, kilka minut od metra Politechnika. Strefa oczekiwania z kawą i herbatą.'],['award','Gwarancja 7 dni','Jeśli stylizacja nie utrzyma się przez tydzień — poprawimy ją bezpłatnie.']];
+const SV={'Manicure i pedicure':[['Manicure klasyczny','Opracowanie skórek, nadanie kształtu, pielęgnacja dłoni','60 min',120],['Manicure hybrydowy','Trwały lakier hybrydowy z wzmocnieniem płytki','1 godz. 30 min',160],['Stylizacja z ozdobami','Przedłużanie lub uzupełnienie, autorski wzór, kryształki','2 godz. 30 min',250],['Pedicure klasyczny','Delikatne opracowanie stóp, peeling i masaż','1 godz. 15 min',190],['Pedicure hybrydowy','Pełny pedicure z lakierem hybrydowym i kremem odżywczym','1 godz. 45 min',230]],
+'Brwi i rzęsy':[['Regulacja i henna brwi','Dobór kształtu i odcienia, henna lub farbka','50 min',120],['Laminacja brwi','Idealna linia, objętość i blask na 6–8 tygodni','1 godz.',170],['Przedłużanie rzęs 1:1','Naturalna objętość i wyraziste spojrzenie','2 godz.',280],['Laminacja rzęs','Podkręcenie, odżywienie i uniesienie naturalnych rzęs','1 godz. 15 min',190],['Zdjęcie przedłużanych rzęs','Bezpieczne usunięcie wraz z pielęgnacją','30 min',60]],
+'Pielęgnacja włosów':[['Strzyżenie damskie','Konsultacja, mycie, strzyżenie i stylizacja','1 godz.',220],['Koloryzacja jednolita','Delikatne formuły, odcień dobrany przez koloryzystkę','2 godz. 30 min',350],['Airtouch / balayage','Zaawansowane rozjaśnianie — cena zależy od długości włosów','4–5 godz.',450],['Keratynowe prostowanie','Głębokie odżywienie i gładkość na 2–3 miesiące','2 godz. 30 min',400],['Rytuał SPA dla skóry głowy','Peeling, maska i masaż dla zdrowych włosów','50 min',150]]};
+const MS=[['Anna Kowalska','Stylistka paznokci','8 lat doświadczenia','1494790108377-be9c29b29330','Portret Anny Kowalskiej, stylistki paznokci'],['Marta Nowak','Brwi i rzęsy','6 lat doświadczenia','1438761681033-6461ffad8d80','Portret Marty Nowak, specjalistki od brwi i rzęs'],['Karolina Wiśniewska','Fryzjerka i koloryzystka','11 lat doświadczenia','1544005313-94ddf0286df2','Portret Karoliny Wiśniewskiej, fryzjerki i koloryzystki']];
+const GL=[['1604654894610-df63bc536371','Manicure hybrydowy w neutralnych odcieniach'],['1560066984-138dadb4c035','Wnętrze salonu LUMIÈRE STUDIO'],['1562322140-8baeececf3df','Efekt koloryzacji włosów'],['1522337360788-8b13dee7a37e','Stylizacja włosów w salonie'],['1487412947147-5cebf100ffc2','Makijaż i stylizacja brwi'],['1519014816548-bf5fe059798b','Pielęgnacja paznokci']];
+const RV=[['Magdalena Lewandowska','Manicure hybrydowy',5,'Chodzę do Anny od pół roku — hybryda trzyma ponad trzy tygodnie, a paznokcie są wyraźnie mocniejsze. Spokojna atmosfera i nikt się nie spieszy.'],['Aleksandra Zielińska','Laminacja rzęs',5,'Marta to prawdziwa profesjonalistka. Spojrzenie jest otwarte, a efekt zupełnie naturalny. Na pewno wrócę na kolejny zabieg.'],['Paulina Dąbrowska','Koloryzacja airtouch',5,'Karolina trafiła w odcień za pierwszym razem, włosy zostały miękkie i żywe. Dziękuję też za szczere porady dotyczące pielęgnacji.']];
+
+const money=n=>n.toLocaleString('pl-PL')+' zł';
+const stars=n=>Array.from({length:n},()=>ic('star',16)).join('');
+document.querySelectorAll('[data-stars]').forEach(e=>e.innerHTML=stars(+e.dataset.stars));
+$('#adv').innerHTML=ADV.map(a=>`<div class="reveal bg-sand rounded-3xl p-6"><div class="w-12 h-12 rounded-full bg-cream text-bronze grid place-items-center">${ic(a[0])}</div><h3 class="font-serif text-2xl mt-4 leading-tight">${a[1]}</h3><p class="text-sm text-ink/65 mt-2 leading-relaxed">${a[2]}</p></div>`).join('');
+const cats=Object.keys(SV);
+function showCat(i){
+ $('#tabs').innerHTML=cats.map((c,k)=>`<button role="tab" aria-selected="${k===i}" data-k="${k}" class="tab ${k===i?'on':'bg-sand'} shrink-0 px-5 py-3 rounded-full text-sm transition">${c}</button>`).join('');
+ $('#slist').innerHTML=SV[cats[i]].map(s=>`<div class="flex items-start justify-between gap-4 p-4 sm:p-5 rounded-2xl hover:bg-cream/70 transition"><div><div class="font-medium">${s[0]}</div><div class="text-sm text-ink/60 mt-1">${s[1]}</div><div class="text-xs text-bronze mt-2 flex items-center gap-1">${ic('clock',14)}${s[2]}</div></div><div class="text-right shrink-0"><div class="font-serif text-2xl whitespace-nowrap">${money(s[3])}</div><button data-book data-svc="${s[0]}" class="text-xs text-bronze underline underline-offset-4 mt-1">Umów wizytę</button></div></div>`).join('');
+ bindBook();}
+$('#tabs').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b)showCat(+b.dataset.k)});
+$('#gal').innerHTML=GL.map(g=>ph(g[0],g[1],'hv reveal rounded-2xl sm:rounded-3xl aspect-[4/5]',700)).join('');
+$('#mst').innerHTML=MS.map(m=>`<div class="reveal hv bg-cream rounded-3xl overflow-hidden">${ph(m[3],m[4],'aspect-[4/5]',700)}<div class="p-6"><h3 class="font-serif text-2xl">${m[0]}</h3><p class="text-sm text-ink/65 mt-1">${m[1]}</p><p class="text-xs text-bronze mt-3">${m[2]}</p><button data-book data-master="${m[0]}" class="mt-4 text-sm border border-ink/20 rounded-full px-5 py-2.5 hover:border-bronze hover:text-bronze transition">Umów wizytę</button></div></div>`).join('');
+$('#rev').innerHTML=RV.map(r=>`<div class="reveal bg-sand rounded-3xl p-7"><div class="text-bronze flex" aria-label="Ocena ${r[2]} na 5">${stars(r[2])}</div><p class="mt-4 leading-relaxed text-ink/80">„${r[3]}”</p><div class="mt-5 pt-4 border-t border-ink/10"><div class="font-medium">${r[0]}</div><div class="text-xs text-ink/55">${r[1]}</div></div></div>`).join('');
+const opts='<option value="">Wybierz usługę</option>'+cats.map(c=>`<optgroup label="${c}">${SV[c].map(s=>`<option>${s[0]}</option>`).join('')}</optgroup>`).join('');
+document.querySelectorAll('[data-services]').forEach(s=>s.innerHTML=opts);
+$('#msel').innerHTML='<option value="">Dowolna specjalistka</option>'+MS.map(m=>`<option>${m[0]}</option>`).join('');
+document.querySelectorAll('[data-i]').forEach(e=>e.innerHTML=ic(e.dataset.i,+(e.dataset.s||24)));
+document.querySelectorAll('input[type=date]').forEach(d=>d.min=new Date().toISOString().slice(0,10));
+showCat(0);
+
+// mobile menu
+const mm=$('#mmenu'),bg=$('#burger');
+bg.onclick=()=>{const o=mm.classList.toggle('hidden');bg.setAttribute('aria-expanded',String(!o))};
+mm.addEventListener('click',e=>{if(e.target.closest('a')){mm.classList.add('hidden');bg.setAttribute('aria-expanded','false')}});
+
+// floating contact button + outside click close
+const fab=$('#fab'),fm=$('#fabmenu'),fb=$('#fabbtn');
+function closeFab(){fm.classList.add('hidden');fm.classList.remove('flex');fb.setAttribute('aria-expanded','false')}
+fb.onclick=(e)=>{e.stopPropagation();const o=fm.classList.toggle('hidden');fm.classList.toggle('flex',!o);fb.setAttribute('aria-expanded',String(!o))};
+document.addEventListener('click',e=>{if(!fab.contains(e.target))closeFab()});
+
+// modal
+const modal=$('#modal');
+function openM(svc,master){modal.classList.remove('hidden');modal.classList.add('flex');document.body.style.overflow='hidden';
+ if(svc)$('#f2 [name=service]').value=svc;if(master)$('#msel').value=master;mm.classList.add('hidden');closeFab();setTimeout(()=>$('#f2 [name=name]').focus(),50)}
+function closeM(){modal.classList.add('hidden');modal.classList.remove('flex');document.body.style.overflow=''}
+function bindBook(){document.querySelectorAll('[data-book]:not([data-b])').forEach(b=>{b.dataset.b=1;b.addEventListener('click',()=>openM(b.dataset.svc,b.dataset.master))})}
+bindBook();
+$('#mclose').onclick=closeM;modal.addEventListener('click',e=>{if(e.target===modal)closeM()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeM();closeFab()}});
+
+// toast
+const toast=$('#toast');let tt;
+function showToast(msg,ok=true){$('#ttext').textContent=msg;$('#ticon').innerHTML=ic(ok?'check':'alert');
+ toast.classList.remove('opacity-0','-translate-y-6');clearTimeout(tt);tt=setTimeout(()=>toast.classList.add('opacity-0','-translate-y-6'),5000)}
+
+// forms: Web3Forms or demo mode (localStorage)
+document.querySelectorAll('[data-form]').forEach(f=>f.addEventListener('submit',async e=>{
+ e.preventDefault();
+ if(!f.checkValidity()){f.reportValidity();return}
+ const btn=f.querySelector('button:not([type=button])'),label=btn.textContent;
+ const data=Object.fromEntries(new FormData(f).entries());
+ btn.disabled=true;btn.textContent='Wysyłanie…';
+ try{
+  if(ACCESS_KEY==='YOUR_ACCESS_KEY'){
+   try{localStorage.setItem('lumiere:lastBooking',JSON.stringify({...data,savedAt:new Date().toISOString()}))}catch(_){}
+   await new Promise(r=>setTimeout(r,600));
+   showToast('Dziękujemy! Zgłoszenie zapisane (tryb demo). Wkrótce się skontaktujemy.');
+  }else{
+   const res=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+    body:JSON.stringify({access_key:ACCESS_KEY,subject:'Nowa rezerwacja — LUMIÈRE STUDIO',from_name:'LUMIÈRE STUDIO',...data})});
+   const j=await res.json();
+   if(!res.ok||!j.success)throw new Error(j.message||'Błąd wysyłki');
+   showToast('Dziękujemy! Zgłoszenie wysłane — odezwiemy się w ciągu 15 minut.');
+  }
+  f.reset();closeM();
+ }catch(err){showToast('Nie udało się wysłać zgłoszenia. Spróbuj ponownie lub zadzwoń: +48 500 000 000.',false)}
+ finally{btn.disabled=false;btn.textContent=label}
+}));
+
+// reveal on scroll
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
